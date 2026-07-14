@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kategorien",
+      "app_id": "6a560c3aaa1cf905f69938aa",
+      "path": "/rest/apps/6a560c3aaa1cf905f69938aa/records",
+      "allowed_fields": [
+        "kategorie_name",
+        "disziplin",
+        "niveau",
+        "altersgruppe",
+        "beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kategorien — Formular"
+    },
+    {
+      "entity": "veranstaltungen",
+      "app_id": "6a560c4542bed8711a3638b1",
+      "path": "/rest/apps/6a560c4542bed8711a3638b1/records",
+      "allowed_fields": [
+        "event_name",
+        "event_datum",
+        "event_ende",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "stadt",
+        "geo_ort",
+        "org_vorname",
+        "org_nachname",
+        "org_email",
+        "org_telefon",
+        "max_teilnehmer",
+        "event_beschreibung",
+        "event_website"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Veranstaltungen — Formular"
+    },
+    {
+      "entity": "skater",
+      "app_id": "6a560c460faa24816a60e8c2",
+      "path": "/rest/apps/6a560c460faa24816a60e8c2/records",
+      "allowed_fields": [
+        "skater_vorname",
+        "skater_nachname",
+        "geburtsdatum",
+        "skater_email",
+        "skater_telefon",
+        "niveau_skater",
+        "stance",
+        "lieblingsspot",
+        "social_media"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Skater — Formular"
+    },
+    {
+      "entity": "anmeldungen",
+      "app_id": "6a560c474ec37ccb740cc860",
+      "path": "/rest/apps/6a560c474ec37ccb740cc860/records",
+      "allowed_fields": [
+        "tshirt_groesse",
+        "notfallkontakt_name",
+        "notfallkontakt_telefon",
+        "anmerkungen",
+        "agb_akzeptiert"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Anmeldungen — Formular"
+    }
+  ]
+}

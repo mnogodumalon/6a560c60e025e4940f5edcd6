@@ -1,0 +1,8 @@
+- Kategorien (kategorien): kategorie_name[string/text], disziplin[lookup/select], niveau[lookup/radio], altersgruppe[lookup/select], beschreibung[string/textarea]
+- Veranstaltungen (veranstaltungen): event_name[string/text], event_datum[date/datetimeminute], event_ende[date/datetimeminute], strasse[string/text], hausnummer[string/text], plz[string/text], stadt[string/text], geo_ort[geo], org_vorname[string/text], org_nachname[string/text], org_email[string/email], org_telefon[string/tel], max_teilnehmer[number], event_beschreibung[string/textarea], event_bild[file], event_website[string/url], event_kategorien[applookup/select]
+  → event_kategorien links to app_id 6a560c3aaa1cf905f69938aa
+- Skater (skater): skater_vorname[string/text], skater_nachname[string/text], geburtsdatum[date/date], skater_email[string/email], skater_telefon[string/tel], niveau_skater[lookup/radio], stance[lookup/radio], lieblingsspot[lookup/select], social_media[string/text], skater_foto[file]
+- Anmeldungen (anmeldungen): anmeldung_event[applookup/select], anmeldung_skater[applookup/select], anmeldung_kategorie[applookup/select], tshirt_groesse[lookup/radio], notfallkontakt_name[string/text], notfallkontakt_telefon[string/tel], anmerkungen[string/textarea], agb_akzeptiert[bool]
+  → anmeldung_event links to app_id 6a560c4542bed8711a3638b1
+  → anmeldung_skater links to app_id 6a560c460faa24816a60e8c2
+  → anmeldung_kategorie links to app_id 6a560c3aaa1cf905f69938aa
