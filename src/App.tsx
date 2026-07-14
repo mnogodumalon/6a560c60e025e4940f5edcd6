@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import KategorienPage from '@/pages/KategorienPage';
 import VeranstaltungenPage from '@/pages/VeranstaltungenPage';
@@ -19,6 +18,7 @@ import PublicFormAnmeldungen from '@/pages/public/PublicForm_Anmeldungen';
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const SkaterAnmeldenPage = lazy(() => import('@/pages/intents/SkaterAnmeldenPage'));
 // </custom:imports>
 
 export default function App() {
@@ -35,13 +35,14 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="kategorien" element={<KategorienPage />} />
                 <Route path="veranstaltungen" element={<VeranstaltungenPage />} />
                 <Route path="skater" element={<SkaterPage />} />
                 <Route path="anmeldungen" element={<AnmeldungenPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/skater-anmelden" element={<Suspense fallback={null}><SkaterAnmeldenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
